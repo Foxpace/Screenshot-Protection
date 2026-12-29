@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Screenshot protection on Android</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#415A88"/>
+      <stop offset="1" stop-color="#1D2543"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#tile)"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 45V28h19M85 28h19v17M24 81v17h19M85 98h19V81" opacity=".6"/>
+    <path d="M64 34 88 44v18q0 20-24 32-24-12-24-32V44z" stroke="#9EF6D9"/>
+    <path d="m54 62 7 7 14-16"/>
+  </g>
+</svg>
